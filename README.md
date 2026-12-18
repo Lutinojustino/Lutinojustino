@@ -23,6 +23,10 @@ Bot de Discord do Covil do Lutino, criado para apoiar a comunidade e as lives:
 - Comandos `!ajuda`, `!live`, `!pix`, `!clipagem`, `!redes`, `!regras`, `!fila` e `!so`
 - Moderação básica
 
+### ✂️ [Cliper](https://github.com/Lutinojustino/cliper)
+
+Ferramenta que gera cortes verticais (9:16) de lives automaticamente, pronta para postar como Shorts/Reels/TikTok. A v1 (junho/2026) está pública no repositório, com licença MIT, e o README conta a evolução do projeto.
+
 ### Outros projetos
 
 - [projeto-react-apis (Pokedex)](https://github.com/Lutinojustino/projeto-react-apis) — [demo](https://lutinojustino.github.io/projeto-react-apis/)
