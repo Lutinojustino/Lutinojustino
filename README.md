@@ -14,7 +14,6 @@ JavaScript • React • HTML • CSS • APIs
 
 ## Projetos em destaque
 
-- [pokedex](https://github.com/Lutinojustino/pokedex)
-- [projeto-react-apis](https://github.com/Lutinojustino/projeto-react-apis)
+- [projeto-react-apis (Pokedex)](https://github.com/Lutinojustino/projeto-react-apis)
 - [projeto-frontendreact](https://github.com/Lutinojustino/projeto-frontendreact)
 - [nlw-habits](https://github.com/Lutinojustino/nlw-habits)
