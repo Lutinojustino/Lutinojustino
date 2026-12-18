@@ -14,6 +14,17 @@ JavaScript • React • HTML • CSS • APIs
 
 ## Projetos em destaque
 
-- [projeto-react-apis (Pokedex)](https://github.com/Lutinojustino/projeto-react-apis)
+### 🦉 Familiar do Covil
+
+Bot de Discord do Covil do Lutino, criado para apoiar a comunidade e as lives:
+
+- Anúncios de live e de cortes
+- Boas-vindas com cargo automático
+- Comandos `!ajuda`, `!live`, `!pix`, `!clipagem`, `!redes`, `!regras`, `!fila` e `!so`
+- Moderação básica
+
+### Outros projetos
+
+- [projeto-react-apis (Pokedex)](https://github.com/Lutinojustino/projeto-react-apis) — [demo](https://lutinojustino.github.io/projeto-react-apis/)
 - [projeto-frontendreact](https://github.com/Lutinojustino/projeto-frontendreact)
-- [nlw-habits](https://github.com/Lutinojustino/nlw-habits)
+- [nlw-habits](https://github.com/Lutinojustino/nlw-habits) — [demo](https://lutinojustino.github.io/nlw-habits/)
