@@ -14,7 +14,7 @@ JavaScript • React • HTML • CSS • APIs
 
 ## Projetos em destaque
 
-### 🦉 Familiar do Covil
+### 🦉 [Familiar do Covil](https://github.com/Lutinojustino/familiar-do-covil)
 
 Bot de Discord do Covil do Lutino, criado para apoiar a comunidade e as lives:
 
